@@ -10,4 +10,3 @@ An AI-powered campus complaint management web application built during **Code Fu
 - **App URL:** https://pixel-perfect-snapshot-8711.lovable.app
 ### 👩‍💻 Team Tricode
 - **Team Leader:** Khushboo (BCA 1st Semester, LPU)
--
